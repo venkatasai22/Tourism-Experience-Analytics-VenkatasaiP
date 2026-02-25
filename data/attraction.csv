@@ -1,0 +1,13 @@
+AttractionId,AttractionCityId,AttractionTypeId,Attraction,AttractionAddress
+1,1,4,Pyramids of Giza,"Giza Plateau, Giza, Egypt"
+2,3,3,Nairobi National Park,"Nairobi, Kenya"
+3,4,2,Forbidden City,"Beijing, China"
+4,7,4,Eiffel Tower,"Champ de Mars, Paris, France"
+5,9,6,Statue of Liberty,"Liberty Island, New York, USA"
+6,12,1,Bondi Beach,"Bondi, Sydney, Australia"
+7,5,2,Taj Mahal,"Agra, India"
+8,6,1,Patong Beach,"Patong, Phuket, Thailand"
+9,8,2,Kremlin,"Moscow, Russia"
+10,10,4,Teotihuacan,"Mexico City, Mexico"
+11,11,1,Copacabana Beach,"Rio de Janeiro, Brazil"
+12,13,1,Natadola Beach,"Natadola, Fiji"
